@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "updated": "2026-12-16",
+  "cities": {
+    "barcelona": [
+      {
+        "id": "kevabro",
+        "name": "Kevabrö",
+        "kind": "restaurant",
+        "area": "Sagrada Família",
+        "mustTry": "Kebab in house-baked bread",
+        "why": "Kebab spot that celebrities and footballers' families posted about. Its new shop by the Sagrada Família keeps showing up on TikTok.",
+        "price": 1,
+        "queue": true
+      },
+      {
+        "id": "lluritu",
+        "name": "Lluritu",
+        "kind": "restaurant",
+        "area": "Gràcia",
+        "mustTry": "Grilled prawns and razor clams with a vermut",
+        "why": "Small seafood bar with lots of TikTok reviews. Now has three shops, still with queues at peak times.",
+        "price": 2,
+        "queue": true
+      }
+    ],
+    "rome": [
+      {
+        "id": "roller-kurtos",
+        "name": "Roller Kürtőskalács",
+        "kind": "sweets",
+        "area": "Trastevere",
+        "mustTry": "Chimney cake filled with cream or Nutella",
+        "why": "Hungarian chimney cakes that went viral on TikTok, tucked away in a Trastevere side street.",
+        "price": 1,
+        "queue": false
+      }
+    ],
+    "brussels": [
+      {
+        "id": "pizza-nizar",
+        "name": "Pizza Nizar",
+        "kind": "restaurant",
+        "area": "Saint-Gilles",
+        "mustTry": "Any pizza from the counter",
+        "why": "A TikTok song about this small pizzeria went viral in 2026. People now come from across Belgium and France.",
+        "price": 1,
+        "queue": true
+      },
+      {
+        "id": "travolta",
+        "name": "Travolta",
+        "kind": "restaurant",
+        "area": "Flagey, Ixelles",
+        "mustTry": "New York-style pizza by the slice",
+        "why": "New slice shop that opened in summer 2026 and is popular with food creators.",
+        "price": 1,
+        "queue": false
+      }
+    ],
+    "ghent": [
+      {
+        "id": "morgen",
+        "name": "Morgen",
+        "kind": "coffee",
+        "area": "City centre",
+        "mustTry": "Sourdough and pastries",
+        "why": "Named best bakery in a recent Belgian food guide and often recommended by local creators.",
+        "price": 1,
+        "queue": false
+      }
+    ],
+    "antwerp": [
+      {
+        "id": "bloesem",
+        "name": "Bloesem",
+        "kind": "restaurant",
+        "area": "Antwerp",
+        "mustTry": "The tasting menu",
+        "why": "Named restaurant of the year in a Belgian food guide. Book ahead.",
+        "price": 3,
+        "queue": false,
+        "bookAhead": true
+      }
+    ]
+  }
+}
